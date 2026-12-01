@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BojanPetrovski_Homework 1_30.11.2026</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <main class="homework">
+        <h1 class="homework-title">BojanPetrovski_Homework 1_30.11.2026</h1>
+        <h2 class="homework-subtitle">Homework assignment #1 - BasicJS and AI</h2>
+        <p class="homework-task">Write a JavaScript program that will calculate the price of 30 Phones, where the price of one phone is $119.95 and the tax rate is 5%.</p>
+        <div>
+            <p class ="homework-explanation">First we set the variables:</p>
+            <p class ="homework-explanation js-code set-variables">     <span class="homework-js price-per-phone">let pricePerPhone = 119.95;</span>
+                                                                        <span class="homework-js phone-quantity">let phoneQuantity = 30;</span>
+                                                                        <span class="homework-js tax-rate">let taxRate = 0.05;</span>
+            </p>
+            <p class ="homework-explanation">Calculate the price of all phones before taxes:</p>
+            <p class ="homework-explanation js-code calculate-price">   <span class="homework-js price-before-tax">let priceBeforeTax = phoneQuantity * pricePerPhone;</span>
+                                                                        <span class="homework-js price-before-tax">console.log("Price before taxes =", priceBeforeTax);</span>
+            </p>
+            <p class ="homework-explanation">Calculate the tax as (5% of the price before taxes):</p>
+            <p class ="homework-explanation js-code calculate-price">   <span class="homework-js tax">let tax = priceBeforeTax * taxRate;</span>
+                                                                        <span class="homework-js tax">console.log("Tax applied =", tax);</span>
+            </p>
+            <p class ="homework-explanation">Calculate the final price adding the price before taxes and the tax:</p>
+            <p class ="homework-explanation js-code calculate-price">   <span class="homework-js final-price">let finalPrice = priceBeforeTax + tax</span>
+                                                                        <span class="homework-js final-price">console.log("Final price =", finalPrice);</span>
+            </p>
+            <p class ="homework-explanation">Final calculation logic:</p>
+            <p class ="homework-explanation js-code final-solution">        <span class="homework-js price-per-phone">Phone quantity: 30</span>
+                                                                            <span class="homework-js phone-quantity">Price per unit: $119.95</span>
+                                                                            <span class="homework-js tax-rate">Tax rate: 5% (which converts to 0.05)</span>
+                                                                            <span class="homework-js tax-rate">30 * 119.95 = 3,598.5</span>
+                                                                            <span class="homework-js tax-rate">3,598.5 * 0.05 = 179.925</span>
+                                                                            <span class="homework-js tax-rate">3,598.5 + 179.925 = 3,778.425</span>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

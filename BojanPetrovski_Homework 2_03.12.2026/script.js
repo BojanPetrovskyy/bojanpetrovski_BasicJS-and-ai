@@ -1,6 +1,10 @@
 let inputValue = prompt("Please enter the year you were born:");
 let parsedNumber = parseInt(inputValue);
-let zodiacSignResult = (parsedNumber - 4) % 12;
+/*let zodiacSignResult = (parsedNumber - 4) % 12; - 
+Mentor tip - this line was moved down on line 15 in the else, 
+because we want to execure only if the input is proper,
+so we don't really need the execution here in the beginning of the code.
+remember - code executes from top to bottom, as written.*/
 
 
 if (inputValue === null) {
@@ -12,6 +16,7 @@ if (inputValue === null) {
     console.log(`Your input "${inputValue}" is not valid.`);
     console.log("Only numbers are accepted. Please refresh the page and input a valid number!");
 } else {
+    let zodiacSignResult = (parsedNumber - 4) % 12;
     console.log(`The year you were born is "${parsedNumber}".`);  
     if (zodiacSignResult === 0) {
         console.log(`Based on that, your Chinese Zodiac sign is "Rat".`)

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BojanPetrovski_Class3_Homework 3_12.12.2026</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>JavaScript function for an ATM</h1>
+    <div>
+        <p>Things to consider:</p>
+        <p>
+            <ol>
+                <li>Variables</li>
+                    <ul>
+                        <li>balance: the hardcoded account money, e.g. let balance = 1000; (let because it changes after a withdrawal)</li>
+                        <li>amount: how much the user wants to withdraw</li>
+                        <li>moneyLeft: balance after the withdrawal</li>
+                    </ul>
+                <li>Function</li>
+                    <ul>
+                        <li>withdraw(amount) takes the requested amount and returns a result</li>
+                        <li>It's the one place where all the ATM logic lives, so you can call it many times</li>                
+                    </ul>
+                <li>If / else</li>
+                    <ul>
+                        <li>if (amount > balance) → return "Not enough money"</li>
+                        <li>else → subtract the amount and return what was withdrawn and what's left</li>
+                        <li>extra check: the amount must be greater than 0</li>
+                    </ul>
+                <li>Switch</li>
+                    <ul>
+                        <li>A switch doesn't fit the "enough money" check, because that's a comparison (>) and switch compares exact values, so we will not use it here</li>                
+                    </ul>
+                <li>Bonus: prompt()</li>
+                    <ul>
+                        <li>prompt("How much do you want to withdraw?") returns a string, so convert it with Number(...)</li>
+                        <li>pass it to withdraw() and show the result with alert() and console.log()</li>                
+                    </ul>
+            </ol>
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

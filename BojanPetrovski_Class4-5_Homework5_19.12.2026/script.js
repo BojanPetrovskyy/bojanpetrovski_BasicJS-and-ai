@@ -31,5 +31,5 @@ function maxMinNumSum(numbers) {
 console.log(maxMinNumSum([1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 10]));
 console.log(maxMinNumSum([36, 42, 84, 125, 243, 11]));
 console.log(maxMinNumSum(["Dog", 3, "sleep", 42, 112, 85, 11, null, false, 56, "string"]))
-console.log(maxMinNumSum([-10, -1, -35, 1, 2, "word", true, null,]));
+console.log(maxMinNumSum([-10, -1, -35, 1, 2, "word", true, null]));
 console.log(maxMinNumSum([-10, -2, -5, -245]));

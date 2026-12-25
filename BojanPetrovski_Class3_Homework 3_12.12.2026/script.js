@@ -3,10 +3,15 @@ let balance = 25800;
 function withdraw(amount) {
     if (amount > balance) {
         return "Not enough money.";
-    } else {
-        balance -= amount;
-        return "Withdrawn: " + amount + ", money left:" + balance;
     }
+//     } else { - ova e zakomentirano bidejki else-ot e redundant tuka, sekako if zavrsuva so return, vleguvame vo if ako e false, taka da nemame potreba od else (polish tip from mentor)
+//         balance -= amount;
+//         return "Withdrawn: " + amount + ", money left:" + balance;
+//     }
+// }
+    balance -= amount;
+    return "Withdrawn: " + amount + ", money left:" + balance;
+    
 }
 
 let keepGoing = true;
